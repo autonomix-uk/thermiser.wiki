@@ -56,7 +56,10 @@ The plugin publishes the following states:
 * temperatureFormat: C or F
 
 ### Variable substitution:
-The plugin supports variable substitution for the set temperature, so for example you can create a variable for desired ‘day’ temperature and let the plugin use the variable as set temperature. To use variable substitution, enter the variable ID wrapped in double percentage signs, as follows:
-%%v:123456789%%
+The plugin supports variable substitution for the set temperature, so for example you can create a variable for desired ‘day’ temperature and let the plugin use the variable as set temperature.
+To use variable substitution, enter the variable ID wrapped in double percentage signs, as follows:
+
+`%%v:123456789%%`
+
 Where 123456789 is the ID of the indigo variable. (You can find the ID in Indigo’s “Variable List”, which you can access from Indigo’s “Window” menu.)
 
